@@ -50,7 +50,7 @@ function submitSignIn() {
         <button class="account-submit" type="submit">Sign In</button>
         <p v-if="signInMessage" class="account-message" role="status">{{ signInMessage }}</p>
         <p class="account-register">
-          Hotel staff? <a href="#dashboard">Open the staff dashboard</a>
+  
         </p>
       </form>
     </div>
