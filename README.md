@@ -1,7 +1,7 @@
 Soljam Hotel
 A Complete Hotel Management & Online Booking Platform
 
-![Vue 3](https://img.shields.io/badge/Vue.js-3-4FC08D?logo=vuedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-Payments-635BFF?logo=stripe&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green.svg)
+!Vue 3 !Vite !TypeScript !Python !FastAPI !PostgreSQL !License
 
 Soljam Hotel is a modern, full-stack hotel management and online booking platform designed to simplify hotel reservations, streamline hotel operations, automate payment processing, and deliver exceptional guest experiences.
 
@@ -82,41 +82,41 @@ Architecture Overview
 The platform follows a modular client-server architecture that separates the frontend, backend business logic, database, and external integrations.
 
 text
-                   CUSTOMERS
-                       |
-                       v
-                VUE 3 FRONTEND
-                       |
-              +--------+--------+
-              |                 |
-              v                 v
-        BOOKING WEBSITE    ADMIN DASHBOARD
-              |                 |
-              +--------+--------+
-                       |
-                       v
-                FASTAPI BACKEND
-                       |
-          +------------+-------------+
-          |            |             |
-          v            v             v
-      POSTGRESQL     PAYMENT       HOTEL
-       DATABASE      GATEWAY      SERVICES
-          |            |             |
-          |            v             |
-          |         WEBHOOKS         |
-          |            |             |
-          +------------+-------------+
-                       |
-                       v
-                 BACKGROUND JOBS
-                  RABBITMQ/CELERY
-                       |
-                +------+------+
-                |             |
-                v             v
-             EMAIL          TWILIO
-          NOTIFICATIONS      SMS
+                      CUSTOMERS
+                          |
+                          v
+                   VUE 3 FRONTEND
+                          |
+              +-----------+-----------+
+              |                       |
+              v                       v
+       BOOKING WEBSITE         ADMIN DASHBOARD
+              |                       |
+              +-----------+-----------+
+                          |
+                          v
+                   FASTAPI BACKEND
+                          |
+          +---------------+---------------+
+          |               |               |
+          v               v               v
+      POSTGRESQL       PAYMENT          HOTEL
+       DATABASE        GATEWAY         SERVICES
+          |               |
+          |               v
+          |            WEBHOOKS
+          |               |
+          +---------------+
+                          |
+                          v
+                  BACKGROUND JOBS
+                   RABBITMQ/CELERY
+                          |
+                    +-----+-----+
+                    |           |
+                    v           v
+                  EMAIL       TWILIO
+              NOTIFICATIONS    SMS
 
 Core Platform Modules
 Module	Responsibilities
@@ -133,9 +133,7 @@ Staff Management	Accounts, roles, permissions
 Dashboard	Operational statistics and analytics
 Reports	Occupancy, revenue, payments, reservations
 Project Structure
-
-The current frontend repository structure is:
-
+Current Frontend Structure
 text
 soljam-hotel/
 │
@@ -155,9 +153,7 @@ soljam-hotel/
 ├── vite.config.js
 └── README.md
 
-
-The intended full-stack structure will evolve toward:
-
+Intended Full-Stack Structure
 text
 soljam-hotel/
 │
@@ -206,7 +202,7 @@ npm
 Git
 Python 3.12+
 PostgreSQL
-Installation
+Frontend Installation
 
 1. Clone the repository
 
@@ -220,7 +216,7 @@ bash
 cd soljam-hotel
 
 
-3. Install frontend dependencies
+3. Install dependencies
 
 bash
 npm install
@@ -257,20 +253,22 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 
-Configure the database and environment variables before starting the backend:
+Start the FastAPI development server:
 
 bash
 uvicorn app.main:app --reload
 
 API Documentation
 
-FastAPI will provide interactive API documentation:
+FastAPI will provide interactive API documentation.
 
-Swagger UI: http://localhost:8000/docs
-ReDoc: http://localhost:8000/redoc
+Documentation	URL
+Swagger UI	http://localhost:8000/docs
+ReDoc	http://localhost:8000/redoc
 Environment Configuration
+Backend Environment Variables
 
-Backend configuration example:
+Create a .env file in the backend directory:
 
 env
 APP_NAME=Soljam Hotel
@@ -288,14 +286,15 @@ PAYMENT_PROVIDER=your_provider
 PAYMENT_SECRET_KEY=your_payment_secret
 PAYMENT_WEBHOOK_SECRET=your_webhook_secret
 
+Frontend Environment Variables
 
-Frontend configuration example:
+Create a .env file in the frontend directory:
 
 env
 VITE_API_URL=http://localhost:8000/api/v1
 
 
-Never commit production credentials or API secrets.
+Important: Never commit production credentials, API secrets, or sensitive environment variables.
 
 Security
 
