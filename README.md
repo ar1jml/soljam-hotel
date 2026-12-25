@@ -1,143 +1,173 @@
 Soljam Hotel
-A Complete Hotel Management & Online Booking Platform
 
-![Vue.js](https://img.shields.io/badge/Vue.js-3-4FC08D?logo=vuedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green.svg)
+A complete hotel management and online booking platform
 
-Soljam Hotel is a modern, full-stack hotel management and online booking platform designed to simplify hotel reservations, streamline hotel operations, automate payment processing, and deliver exceptional guest experiences.
+Soljam Hotel is a modern hotel management platform designed to simplify online reservations, streamline hotel operations, manage room availability, process international card payments, and improve guest experiences.
 
-Built around a single-hotel business model, the platform combines a customer-facing booking experience with a comprehensive hotel administration system.
+Built around a single-hotel business model, the platform combines a customer-facing booking website with a centralized hotel administration system.
 
-Guests can explore rooms, check availability, make reservations, and pay securely using international debit and credit cards. Hotel staff can manage room inventory, reservations, guest information, payments, check-ins, check-outs, housekeeping, and operational reports through a centralized dashboard.
-
-The platform uses Vue 3 and JavaScript for the frontend, Python and FastAPI for the backend, and PostgreSQL for database management.
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white) ![Vue](https://img.shields.io/badge/Frontend-Vue%203-4FC08D?logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/Build-Vite-646CFF?logo=vite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 Overview
 
-Soljam Hotel aims to digitize the complete hotel management lifecycle through a unified digital platform.
+Soljam Hotel is designed as a full-stack hotel management and online booking application with a Vue 3 frontend, FastAPI backend, and PostgreSQL database.
 
-The system connects customer reservations with internal hotel operations, providing a centralized solution for managing room availability, booking workflows, guest services, and financial transactions.
+The platform connects guest reservations with internal hotel operations, providing a centralized system for managing rooms, bookings, payments, guests, reception, housekeeping, and financial reporting.
 
-Business Model
+Business model
 Attribute	Description
-Business Type	Single Hotel
-Platform Type	Hotel Management & Online Booking
-Primary Currency	USD ($)
-Payment Methods	International Debit & Credit Cards
-Customer Interface	Public Booking Website
-Administration	Hotel Management Dashboard
-Platform Capabilities
-Guest Booking Platform
-Modern hotel homepage and property information.
-Room categories, photographs, and amenities.
-Room availability search.
-Online reservation management.
-Secure international card payments.
-Booking confirmations and payment receipts.
-Guest accounts and reservation history.
-Hotel Management System
-Centralized administration dashboard.
-Room and room-category management.
-Room pricing and availability management.
-Reservation management.
-Guest profile management.
-Reception and front-desk operations.
-Guest check-in and check-out.
-Housekeeping and room readiness management.
-Staff accounts and role-based permissions.
-Financial tracking and reporting.
-Payment and Automation
-International card payment integration.
-Stripe payment gateway integration.
-Payment status verification.
-Payment webhook handling.
-Automated booking notifications.
-Background task processing.
-Guest email and SMS notifications.
-Technology Stack
-Layer	Technology
-Frontend Framework	Vue.js 3
-Frontend Language	JavaScript (ES6+)
-Build Tool	Vite
-Backend Language	Python
-Backend Framework	FastAPI
-API Architecture	RESTful API
+Business type	Single Hotel
+Platform	Hotel Management & Online Booking
+Primary currency	USD ($)
+Payment methods	International debit and credit cards
+Customer interface	Public hotel booking website
+Administration	Hotel management dashboard
+Planned platform capabilities
+
+Guest booking
+
+Hotel information, facilities, and image galleries
+Room categories, photographs, and amenities
+Room availability and pricing search
+Online reservation creation and management
+Secure international card payments
+Booking confirmations and payment receipts
+Guest accounts and reservation history
+
+Hotel management
+
+Centralized administration dashboard
+Room and room-category management
+Room inventory, availability, and pricing
+Reservation management
+Guest profile management
+Reception and front-desk operations
+Guest check-in and check-out
+Housekeeping and room readiness management
+Staff accounts and role-based permissions
+Financial reports and operational analytics
+
+Payments and notifications
+
+International card payment integration
+Stripe payment processing
+Payment status tracking
+Payment webhook verification
+Booking confirmation notifications
+Automated email and SMS notifications
+Background task processing
+Development status
+
+The project is being developed toward a complete hotel management and online booking platform.
+
+The existing Vue frontend is the starting point for the customer-facing and administrative interfaces. Backend services, database integration, and end-to-end workflows will be implemented progressively.
+
+Remaining implementation milestones
+Establish the FastAPI backend structure.
+Configure PostgreSQL and SQLAlchemy.
+Implement authentication and role-based authorization.
+Build room categories, rooms, and inventory management.
+Implement room availability and pricing.
+Develop complete reservation workflows.
+Integrate international card payments.
+Implement payment webhooks and transaction records.
+Build guest accounts and reservation history.
+Implement reception, check-in, and check-out.
+Implement housekeeping and maintenance management.
+Develop staff management and permissions.
+Add automated email and SMS notifications.
+Implement financial reports and hotel analytics.
+Complete production deployment and security verification.
+
+These are development targets, not claims that the features are already implemented.
+
+Product flow
+
+The intended guest booking journey is:
+
+Visit the Soljam Hotel website.
+Explore available room categories and facilities.
+Select check-in and check-out dates.
+Search available rooms.
+Select a room and provide guest information.
+Complete payment using an international debit or credit card.
+Receive booking confirmation and payment details.
+Manage reservations through a guest account.
+
+The hotel administration workflow covers:
+
+Staff authentication.
+Reviewing reservations and hotel activity.
+Managing rooms and room availability.
+Managing guest information.
+Processing arrivals and departures.
+Updating housekeeping status.
+Monitoring payments and financial reports.
+Technology
+Area	Technology
+Frontend	Vue 3, JavaScript
+Build tool	Vite
+Frontend routing	Vue Router
+Frontend state management	Pinia (planned)
+Backend API	Python, FastAPI
+Data access	SQLAlchemy
 Database	PostgreSQL
-ORM	SQLAlchemy
-Database Migrations	Alembic
-Data Validation	Pydantic
-Authentication	JWT / Secure Sessions
-Payment Processing	Stripe
-Background Jobs	RabbitMQ / Celery
-Notifications	Twilio / Email Service
-Frontend Hosting	Vercel
-Version Control	Git / GitHub
-Containerization	Docker
+Database migrations	Alembic
+Data validation	Pydantic
+Authentication	JWT, secure password hashing
+Payment processing	Stripe
+Background jobs	RabbitMQ, Celery
+Notifications	Twilio, Email
+Frontend deployment	Vercel
+Version control	Git, GitHub
+Architecture
 
-Note: The technology stack describes the intended platform architecture. Integrations will be introduced and verified during development.
-
-Architecture Overview
-
-The platform follows a modular client-server architecture that separates the frontend, backend business logic, database, and external integrations.
+The intended application architecture separates the frontend, backend, database, and external services.
 
 text
-                       CUSTOMERS
-                           |
-                           v
-                    VUE 3 FRONTEND
-                      JAVASCRIPT
-                           |
-               +-----------+-----------+
-               |                       |
-               v                       v
-        BOOKING WEBSITE         ADMIN DASHBOARD
-               |                       |
-               +-----------+-----------+
-                           |
-                           v
-                    FASTAPI BACKEND
-                           |
-           +---------------+---------------+
-           |               |               |
-           v               v               v
-       POSTGRESQL       STRIPE           HOTEL
-        DATABASE       PAYMENTS         SERVICES
-           |               |
-           |               v
-           |            WEBHOOKS
-           |               |
-           +---------------+
-                           |
-                           v
-                   BACKGROUND JOBS
-                    RABBITMQ/CELERY
-                           |
-                     +-----+-----+
-                     |           |
-                     v           v
-                   EMAIL       TWILIO
-               NOTIFICATIONS    SMS
+                   GUESTS / STAFF
+                         |
+                         v
+                  VUE 3 FRONTEND
+                    JAVASCRIPT
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+       BOOKING WEBSITE       ADMIN DASHBOARD
+              |                     |
+              +----------+----------+
+                         |
+                         v
+                  FASTAPI BACKEND
+                         |
+           +-------------+-------------+
+           |             |             |
+           v             v             v
+       POSTGRESQL      STRIPE       HOTEL
+        DATABASE      PAYMENTS     SERVICES
+           |             |
+           |             v
+           |          WEBHOOKS
+           |             |
+           +-------------+
+                         |
+                         v
+                 BACKGROUND JOBS
+                  RABBITMQ/CELERY
+                         |
+                   +-----+-----+
+                   |           |
+                   v           v
+                 EMAIL       TWILIO
+             NOTIFICATIONS    SMS
 
-Core Platform Modules
-Module	Responsibilities
-Authentication	Registration, login, roles, permissions
-Hotel Website	Homepage, facilities, gallery, contact
-Room Management	Categories, rooms, amenities, pricing
-Availability	Room inventory and availability search
-Reservations	Booking creation, confirmation, cancellation
-Payments	Card transactions, refunds, payment tracking
-Guest Management	Guest profiles and reservation history
-Reception	Check-in, check-out, room assignment
-Housekeeping	Cleaning tasks and room readiness
-Staff Management	Accounts, roles, permissions
-Dashboard	Operational statistics and analytics
-Reports	Occupancy, revenue, payments, reservations
-Project Structure
-Current Frontend Structure
+Project structure
+Current frontend structure
 text
 soljam-hotel/
 │
 ├── public/
-│
 ├── src/
 │   ├── assets/
 │   ├── components/
@@ -152,7 +182,7 @@ soljam-hotel/
 ├── vite.config.js
 └── README.md
 
-Intended Full-Stack Structure
+Intended full-stack structure
 text
 soljam-hotel/
 │
@@ -181,8 +211,6 @@ soljam-hotel/
 │   └── App.vue
 │
 ├── public/
-├── .vscode/
-├── index.html
 ├── package.json
 ├── package-lock.json
 ├── vite.config.js
@@ -194,104 +222,89 @@ soljam-hotel/
 └── LICENSE
 
 
-The full-stack structure is a target architecture. The backend directories and modules will be created as implementation progresses.
+The intended structure is a development target and will evolve as backend modules are introduced.
 
-Getting Started
+Quick start
 Prerequisites
 Node.js (LTS)
 npm
-Git
 Python 3.12+
 PostgreSQL
-Frontend Installation
+Git
+Frontend setup
 
-1. Clone the repository
+Clone the repository:
 
 bash
 git clone https://github.com/ar1jml/soljam-hotel.git
 
 
-2. Navigate to the project
+Navigate to the project:
 
 bash
 cd soljam-hotel
 
 
-3. Install dependencies
+Install dependencies:
 
 bash
 npm install
 
 
-4. Start the development server
+Start the development server:
 
 bash
 npm run dev
 
 
-5. Build for production
+Build for production:
 
 bash
 npm run build
 
 
-6. Preview the production build
+Preview the production build:
 
 bash
 npm run preview
 
-Backend Setup
+Backend setup
 
-Once the backend application is available:
-
-1. Navigate to the backend directory
+Once the backend structure and requirements are available:
 
 bash
 cd backend
-
-
-2. Create a Python virtual environment
-
-bash
 python -m venv venv
 
 
-3. Activate the environment
-
-Linux / macOS:
+Activate the virtual environment:
 
 bash
 source venv/bin/activate
 
 
-Windows:
-
-bash
-venv\Scripts\activate
-
-
-4. Install backend dependencies
+Install dependencies:
 
 bash
 pip install -r requirements.txt
 
 
-5. Start the FastAPI development server
+Start the FastAPI server:
 
 bash
 uvicorn app.main:app --reload
 
-API Documentation
+API documentation
 
-FastAPI provides interactive API documentation.
+When the FastAPI backend is running:
 
-Documentation	URL
-Swagger UI	http://localhost:8000/docs
-ReDoc	http://localhost:8000/redoc
-Environment Configuration
-Backend Environment Variables
+Swagger UI: http://localhost:8000/docs
+ReDoc: http://localhost:8000/redoc
+Configuration
 
-Create a .env file inside the backend directory:
+The backend will use environment variables for database access, authentication, and payment integration.
+
+Example backend .env:
 
 env
 APP_NAME=Soljam Hotel
@@ -305,72 +318,50 @@ JWT_ALGORITHM=HS256
 
 FRONTEND_URL=http://localhost:5173
 
-PAYMENT_PROVIDER=stripe
 STRIPE_SECRET_KEY=your_stripe_secret
 STRIPE_WEBHOOK_SECRET=your_webhook_secret
 
-Frontend Environment Variables
 
-Create a .env file in the frontend project root (the current repository root):
+Example frontend .env:
 
 env
 VITE_API_URL=http://localhost:8000/api/v1
 
 
-Important: Never commit production credentials, API secrets, or sensitive environment variables.
+Never commit production credentials, API secrets, or environment-specific configuration.
 
 Security
 
-Security is a core requirement of Soljam Hotel.
-
-The platform will implement:
+Security requirements include:
 
 Secure password hashing.
-Authentication and role-based authorization.
-Protected administrative APIs.
+JWT authentication and role-based authorization.
+Protected administrative endpoints.
 HTTPS communication.
-Input validation.
+Request validation.
 Secure payment processing.
-Payment webhook verification.
+Payment webhook signature verification.
 Database access controls.
 Environment-based secret management.
 Audit logging.
 Automated database backups.
 
-Sensitive card information will be handled by the payment provider rather than stored directly in the application database.
+Card details should be handled by the payment provider rather than stored directly in the application database.
 
 Deployment
 
-Live Application: Soljam Hotel
+Live application: https://soljam-hotel-psi.vercel.app/
 
-The frontend is deployed through Vercel.
+The frontend is deployed through Vercel. Backend and database production deployment will be configured as full-stack development progresses.
 
-The backend and database deployment will be configured as the full-stack application is implemented.
-
-Future Development
-
-The development roadmap includes:
-
-Complete FastAPI backend implementation.
-PostgreSQL database integration.
-Authentication and role-based access control.
-Complete room and inventory management.
-End-to-end reservation workflows.
-Secure international card payment integration.
-Guest account and reservation management.
-Reception and front-desk operations.
-Housekeeping and maintenance management.
-Automated email and SMS notifications.
-Hotel analytics and financial reporting.
-Production deployment and monitoring.
-Project Documentation
-Document	Description
-README.md	Project overview and setup
-PRD.md	Product requirements and business rules
-Technical_Architecture.md	System architecture and technical design
-Implementation_Guide.md	Development and implementation instructions
+Documentation
+Product Requirements Document - Business model, product scope, requirements, and acceptance criteria.
+Implementation Guide - Development setup, implementation phases, commands, and testing.
+Technical Architecture - Application architecture, database design, API structure, and integrations.
 License
 
-This project is intended to use the MIT License. See the LICENSE file for details.
+MIT License. See LICENSE for details.
+
+Built by Arafat J. | Python Backend Developer
 
 Soljam Hotel — Modern Hospitality, Simplified.
